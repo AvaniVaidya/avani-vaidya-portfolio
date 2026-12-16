@@ -89,11 +89,10 @@ export default function Home() {
               // maxWidth: 760,
             }}
           >
-            I am a results-driven{" "}
-            <strong>Full Stack Software Engineer with 4 years</strong> of
-            experience building scalable, high-performance systems. Experienced
-            in taking ownership of complex problems end-to-end, from design
-            through implementation and optimization.
+            I am a results-driven Full Stack Software Engineer with experience
+            in building scalable, high-performant systems. Skilled at owning
+            complex problems end-to-end, from design through implementation and
+            optimization.
           </p>
           <p
             style={{
@@ -116,18 +115,6 @@ export default function Home() {
             Passionate about building efficient systems and continuously
             learning new technologies.
           </p>
-          <p
-            style={{
-              margin: "12px 0 0",
-              fontSize: "1.25rem",
-              fontStyle: "italic",
-              color: "rgb(198, 37, 48)",
-            }}
-          >
-            <br />I am actively seeking software engineering opportunities.
-            Would love to connect and explore how I can contribute to your
-            team!{" "}
-          </p>
           <div
             style={{
               marginTop: "2rem",
@@ -136,7 +123,7 @@ export default function Home() {
               gap: "18px",
             }}
           >
-            <a
+            {/* <a
               href="https://drive.google.com/file/d/13G1F8VU9HqUhu9xPyHWDzZywZpB__Hc8/view"
               target="_blank"
               rel="noreferrer"
@@ -151,7 +138,7 @@ export default function Home() {
               }}
             >
               Download Resume
-            </a>
+            </a> */}
             <a
               href="https://github.com/avanivaidya"
               target="_blank"
@@ -310,7 +297,133 @@ export default function Home() {
               }}
             >
               <div style={{ fontSize: "1.25rem", marginTop: 2 }}>
-                June 2025 - Present
+                Oct 2026 - Present
+              </div>
+              <div
+                style={{
+                  backgroundColor: "#444",
+                  width: 2,
+                  minHeight: "100%",
+                  borderRadius: 999,
+                }}
+              />
+              <div style={{ paddingLeft: 6 }}>
+                <p
+                  style={{
+                    margin: "0 0 4px",
+                    fontWeight: 700,
+                    fontSize: "1.25rem",
+                  }}
+                >
+                  Software Development Engineer I
+                </p>
+                <p
+                  style={{
+                    margin: "0 0 4px",
+                    color: "#333",
+                    fontSize: "1.15rem",
+                  }}
+                >
+                  Esri · Redlands, CA
+                </p>
+              </div>
+            </div>
+
+            <div
+              style={{
+                display: "grid",
+                gridTemplateColumns: "185px 1px 1fr auto",
+                gap: "6px",
+                alignItems: "start",
+              }}
+            >
+              <div style={{ fontSize: "1.25rem", marginTop: 2 }}>
+                Apr 2026 - Sept 2026
+              </div>
+              <div
+                style={{
+                  backgroundColor: "#444",
+                  width: 2,
+                  minHeight: "100%",
+                  borderRadius: 999,
+                }}
+              />
+              <div style={{ paddingLeft: 6 }}>
+                <p
+                  style={{
+                    margin: "0 0 4px",
+                    fontWeight: 700,
+                    fontSize: "1.25rem",
+                  }}
+                >
+                  Software Engineer
+                </p>
+                <p
+                  style={{
+                    margin: "0 0 4px",
+                    color: "#333",
+                    fontSize: "1.15rem",
+                  }}
+                >
+                  JPMorgan Chase &amp; Co. · Plano, TX
+                </p>
+                <p
+                  style={{
+                    margin: "10px 0",
+                    color: "#333",
+                    fontSize: "1.10rem",
+                    fontStyle: "italic",
+                  }}
+                >
+                  <br />
+                  {" · "}Performed release engineering activities for Java-based
+                  applications using <strong>Jenkins CI/CD pipelines</strong>,
+                  deploying containerized services across multiple test and
+                  production environments.
+                  <br />
+                  <br />
+                  {" · "}Managed deployment configurations through Jules
+                  pipeline definitions, selecting feature branches and target
+                  environments for automated application deployment and testing.
+                  <br />
+                  <br />
+                  {" · "}Investigated production incidents using
+                  <strong> Splunk</strong> by correlating distributed service
+                  logs through Trace IDs, identifying root causes and reducing
+                  troubleshooting time.
+                  <br />
+                  <br />
+                  {" · "}Developed complex{" "}
+                  <strong>Splunk search queries</strong> to analyze application
+                  behavior, investigate ad hoc production issues, and support
+                  engineering teams during incident resolution.
+                  <br />
+                  <br />
+                  {" · "}Engineered a conversational AI assistant using the
+                  <strong> Rasa framework</strong>, designing NLU pipelines and
+                  training data for intent classification and entity extraction,
+                  ensuring domain-specific accuracy while eliminating dependency
+                  on LLM APIs and reducing operational costs.
+                  <br />
+                  <br />
+                  {" · "}Developed and maintained custom Rasa-based action
+                  services in <strong>Python</strong> to integrate with external
+                  APIs, supporting real-time data retrieval and business process
+                  automation.
+                </p>
+              </div>
+            </div>
+
+            <div
+              style={{
+                display: "grid",
+                gridTemplateColumns: "185px 1px 1fr auto",
+                gap: "6px",
+                alignItems: "start",
+              }}
+            >
+              <div style={{ fontSize: "1.25rem", marginTop: 2 }}>
+                June 2025 - Mar 2026
               </div>
               <div
                 style={{
@@ -831,9 +944,8 @@ export default function Home() {
               margin: "0 auto",
             }}
           >
-            If you'd like to discuss opportunities, collaborate on projects, or
-            just say hello.. <br />
-            feel free to reach out.
+            If you'd like to collaborate on projects, or just say hello, feel
+            free to reach out.
           </p>
 
           <div
@@ -865,7 +977,7 @@ export default function Home() {
           </div>
 
           <p style={{ marginTop: "20px", color: "#111", fontSize: "1.15rem" }}>
-            Santa Clara, CA · Open to Relocation
+            Redlands, CA
           </p>
         </section>
       </main>
